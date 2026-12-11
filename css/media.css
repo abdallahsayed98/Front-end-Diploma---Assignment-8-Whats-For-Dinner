@@ -1,24 +1,35 @@
 /* Small devices (landscape phones, 576px and up) */
-@media (min-width: 576px) { 
-
+@media (min-width: 576px) {
 }
 
 /* Medium devices (tablets, 768px and up) */
 @media (min-width: 768px) {
-    
+    .header .navbar-nav {
+        border-top: none;
+    }
+
+    .header .nav-link img {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+    .header .navbar-brand h1 {
+        font-size: 1.5rem;
+    }
+
+    .header .navbar-brand p {
+        font-size: 0.875rem;
+    }
 }
 
 /* Large devices (desktops, 992px and up) */
 @media (min-width: 992px) {
-    
 }
 
 /* X-Large devices (large desktops, 1200px and up) */
 @media (min-width: 1200px) {
-    
 }
 
 /* XX-Large devices (larger desktops, 1400px and up) */
-@media (min-width: 1400px) { 
-    
+@media (min-width: 1400px) {
 }
