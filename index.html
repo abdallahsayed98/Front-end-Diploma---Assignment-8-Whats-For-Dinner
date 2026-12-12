@@ -93,6 +93,489 @@
                 </div>
             </nav>
         </header>
+        <section id="recipe-display" class="recipe-display">
+            <div class="container-xl px-5">
+                <div class="card border">
+                    <div class="row h-100 w-100 m-0 g-0">
+                        <div
+                            class="col-12 col-lg-5 card-image position-relative"
+                        >
+                            <img
+                                src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=800"
+                                class="w-100 h-100 object-fit-cover"
+                                id="recipeImg"
+                                alt="Grilled chicken breast with herbs and vegetables"
+                            />
+                            <div
+                                class="reviews position-absolute bg-white rounded-pill px-3 py-2"
+                            >
+                                <span class="rating me-2 fw-bold">
+                                    <i
+                                        class="fa-solid fa-star text-warning"
+                                    ></i>
+                                    <span id="ratingAvg">4.4</span>
+                                </span>
+                                <span class="count"
+                                    >(<span id="reviewsCount">198</span>
+                                    reviews)</span
+                                >
+                            </div>
+                            <div
+                                class="info position-absolute bg-white rounded-4"
+                            >
+                                <div class="row text-center gx-3">
+                                    <div class="col-4">
+                                        <div class="prep-time">
+                                            <i
+                                                class="fa-solid fa-clock mb-2"
+                                            ></i>
+                                            <p class="type mb-0">Prep Time</p>
+                                            <p class="value mb-0 fw-bold">
+                                                <span id="prepTime">15</span>
+                                                min
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="cook-time">
+                                            <i
+                                                class="fa-solid fa-fire-burner mb-2"
+                                            ></i>
+                                            <p class="type mb-0">Cook Time</p>
+                                            <p class="value mb-0 fw-bold">
+                                                <span id="cookTime">0</span> min
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="servings">
+                                            <i
+                                                class="fa-solid fa-users mb-2"
+                                            ></i>
+                                            <p class="type mb-0">Servings</p>
+                                            <p class="value mb-0 fw-bold">
+                                                <span id="servings">2</span>
+                                                people
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-7 card-body">
+                            <div
+                                class="description d-flex flex-column-reverse flex-md-row justify-content-md-between"
+                            >
+                                <div>
+                                    <div
+                                        class="cateogry-info d-flex align-items-center"
+                                    >
+                                        <span id="level" class="rounded-pill"
+                                            >Easy</span
+                                        >
+                                        <span id="category" class="rounded-pill"
+                                            >Mediterranean</span
+                                        >
+                                    </div>
+                                    <h3 id="title" class="mb-2 fw-bold">
+                                        Caesar Salad
+                                    </h3>
+                                    <p id="description" class="m-0">
+                                        Classic salad with crispy romaine and
+                                        creamy dressing
+                                    </p>
+                                </div>
+                                <div class="icons d-flex gap-1">
+                                    <div
+                                        class="d-flex justify-content-center align-items-center"
+                                    >
+                                        <i class="fa-solid fa-bookmark"></i>
+                                    </div>
+                                    <div
+                                        class="d-flex justify-content-center align-items-center"
+                                    >
+                                        <i class="fa-solid fa-share-nodes"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="time-warning rounded-3 p-3 d-flex align-items-center mb-4 d-none"
+                                id="timeWarning"
+                            >
+                                <i class="fa-solid fa-triangle-exclamation"></i>
+                                <div>
+                                    <p class="head mb-0">
+                                        Extended Preparation Time
+                                    </p>
+                                    <p class="message mb-0">
+                                        This recipe requires more than 45
+                                        minutes to prepare. Plan accordingly!
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="info-tabs">
+                                <!-- Tab Navigation -->
+                                <ul
+                                    class="nav nav-tabs text-center border-bottom p-3 mb-4"
+                                    id="recipeTab"
+                                    role="tablist"
+                                >
+                                    <li
+                                        class="nav-item w-25"
+                                        role="presentation"
+                                    >
+                                        <a
+                                            class="nav-link active"
+                                            id="ingredients-tab"
+                                            data-bs-toggle="tab"
+                                            data-bs-target="#ingredients-pane"
+                                            href="#ingredients-pane"
+                                            role="tab"
+                                            aria-controls="ingredients-pane"
+                                            aria-selected="true"
+                                        >
+                                            <i
+                                                class="fa-solid fa-list-check me-1 me-md-2"
+                                            ></i
+                                            >Ingredients</a
+                                        >
+                                    </li>
+                                    <li
+                                        class="nav-item w-25"
+                                        role="presentation"
+                                    >
+                                        <a
+                                            class="nav-link"
+                                            id="instructions-tab"
+                                            data-bs-toggle="tab"
+                                            data-bs-target="#instructions-pane"
+                                            href="#instructions-pane"
+                                            role="tab"
+                                            aria-controls="instructions-pane"
+                                            aria-selected="false"
+                                            ><i
+                                                class="fa-brands fa-leanpub me-1 me-md-2"
+                                            ></i
+                                            >Instructions</a
+                                        >
+                                    </li>
+                                    <li
+                                        class="nav-item w-25"
+                                        role="presentation"
+                                    >
+                                        <a
+                                            class="nav-link"
+                                            id="nutrition-tab"
+                                            data-bs-toggle="tab"
+                                            data-bs-target="#nutrition-pane"
+                                            href="#nutrition-pane"
+                                            role="tab"
+                                            aria-controls="nutrition-pane"
+                                            aria-selected="false"
+                                            ><i
+                                                class="fa-solid fa-chart-pie me-1 me-md-2"
+                                            ></i
+                                            >Nutrition</a
+                                        >
+                                    </li>
+                                    <li
+                                        class="nav-item w-25"
+                                        role="presentation"
+                                    >
+                                        <a
+                                            class="nav-link"
+                                            id="tips-tab"
+                                            data-bs-toggle="tab"
+                                            data-bs-target="#tips-pane"
+                                            href="#tips-pane"
+                                            role="tab"
+                                            aria-controls="tips-pane"
+                                            aria-selected="false"
+                                            ><i
+                                                class="fa-solid fa-lightbulb me-1 me-md-2"
+                                            ></i
+                                            >Chef's Tips</a
+                                        >
+                                    </li>
+                                </ul>
+
+                                <!-- Tab Content -->
+                                <div
+                                    class="tab-content border-0"
+                                    id="recipeTabContent"
+                                >
+                                    <div
+                                        class="tab-pane fade show active"
+                                        id="ingredients-pane"
+                                        role="tabpanel"
+                                        aria-labelledby="ingredients-tab"
+                                        tabindex="0"
+                                    >
+                                        <div
+                                            class="ingredients-tab rounded-4 p-4"
+                                        >
+                                            <ul
+                                                class="mb-0 list-unstyled"
+                                                id="ingredients"
+                                            >
+                                                <li>
+                                                    <div class="d-flex">
+                                                        <div
+                                                            class="index rounded-circle fw-bold d-flex justify-content-center align-items-center"
+                                                        >
+                                                            1
+                                                        </div>
+                                                        <span class="ingredient"
+                                                            >200g rice
+                                                            noodles</span
+                                                        >
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="tab-pane fade"
+                                        id="instructions-pane"
+                                        role="tabpanel"
+                                        aria-labelledby="instructions-tab"
+                                        tabindex="0"
+                                    >
+                                        <div class="instructions-list">
+                                            <div
+                                                class="d-flex flex-column gap-4"
+                                                id="instructions"
+                                            >
+                                                <div class="d-flex gap-3">
+                                                    <div
+                                                        class="instruction-index rounded-4 fw-bold text-white d-flex align-items-center justify-content-center"
+                                                    >
+                                                        1
+                                                    </div>
+                                                    <div class="pt-2">
+                                                        <p
+                                                            class="instruction mb-0"
+                                                        >
+                                                            Let pizza dough come
+                                                            to room temperature
+                                                            and rest for 1 hour.
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="tab-pane fade"
+                                        id="nutrition-pane"
+                                        role="tabpanel"
+                                        aria-labelledby="nutrition-tab"
+                                        tabindex="0"
+                                    >
+                                        <div class="nutrition row g-3 mx-0">
+                                            <div
+                                                class="nutrition-info col-12 col-md-6"
+                                            >
+                                                <div
+                                                    class="calories info d-flex justify-content-between align-items-center p-3"
+                                                >
+                                                    <div
+                                                        class="d-flex align-items-center"
+                                                    >
+                                                        <div
+                                                            class="icon d-flex align-items-center justify-content-center rounded-3 me-2"
+                                                        >
+                                                            <i
+                                                                class="fa-solid fa-fire"
+                                                            ></i>
+                                                        </div>
+                                                        <span class="type ms-1"
+                                                            >Calories</span
+                                                        >
+                                                    </div>
+                                                    <span class="value fw-bold"
+                                                        ><span id="calories"
+                                                            >580</span
+                                                        ></span
+                                                    >
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="nutrition-info col-12 col-md-6"
+                                            >
+                                                <div
+                                                    class="protein info d-flex justify-content-between align-items-center p-3"
+                                                >
+                                                    <div
+                                                        class="d-flex align-items-center"
+                                                    >
+                                                        <div
+                                                            class="icon d-flex align-items-center justify-content-center rounded-3 me-2"
+                                                        >
+                                                            <i
+                                                                class="fa-solid fa-dumbbell"
+                                                            ></i>
+                                                        </div>
+                                                        <span class="type ms-1"
+                                                            >Protein</span
+                                                        >
+                                                    </div>
+                                                    <span class="value fw-bold"
+                                                        ><span id="protein"
+                                                            >24</span
+                                                        ></span
+                                                    >
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="nutrition-info col-12 col-md-6"
+                                            >
+                                                <div
+                                                    class="carbs info d-flex justify-content-between align-items-center p-3"
+                                                >
+                                                    <div
+                                                        class="d-flex align-items-center"
+                                                    >
+                                                        <div
+                                                            class="icon d-flex align-items-center justify-content-center rounded-3 me-2"
+                                                        >
+                                                            <i
+                                                                class="fa-solid fa-wheat-awn"
+                                                            ></i>
+                                                        </div>
+                                                        <span class="type ms-1"
+                                                            >Carbohydrates</span
+                                                        >
+                                                    </div>
+                                                    <span class="value fw-bold"
+                                                        ><span id="carbs"
+                                                            >68</span
+                                                        ></span
+                                                    >
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="nutrition-info col-12 col-md-6"
+                                            >
+                                                <div
+                                                    class="fat info d-flex justify-content-between align-items-center p-3"
+                                                >
+                                                    <div
+                                                        class="d-flex align-items-center"
+                                                    >
+                                                        <div
+                                                            class="icon d-flex align-items-center justify-content-center rounded-3 me-2"
+                                                        >
+                                                            <i
+                                                                class="fa-solid fa-droplet"
+                                                            ></i>
+                                                        </div>
+                                                        <span class="type ms-1"
+                                                            >Fat</span
+                                                        >
+                                                    </div>
+                                                    <span class="value fw-bold"
+                                                        ><span id="fat"
+                                                            >22</span
+                                                        ></span
+                                                    >
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="nutrition-info col-12 col-md-6"
+                                            >
+                                                <div
+                                                    class="fiber info d-flex justify-content-between align-items-center p-3"
+                                                >
+                                                    <div
+                                                        class="d-flex align-items-center"
+                                                    >
+                                                        <div
+                                                            class="icon d-flex align-items-center justify-content-center rounded-3 me-2"
+                                                        >
+                                                            <i
+                                                                class="fa-solid fa-seedling"
+                                                            ></i>
+                                                        </div>
+                                                        <span class="type ms-1"
+                                                            >Fiber</span
+                                                        >
+                                                    </div>
+                                                    <span class="value fw-bold"
+                                                        ><span id="fiber"
+                                                            >4</span
+                                                        ></span
+                                                    >
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="nutrition-info col-12 col-md-6"
+                                            >
+                                                <div
+                                                    class="sodium info d-flex justify-content-between align-items-center p-3"
+                                                >
+                                                    <div
+                                                        class="d-flex align-items-center"
+                                                    >
+                                                        <div
+                                                            class="icon d-flex align-items-center justify-content-center rounded-3 me-2"
+                                                        >
+                                                            <i
+                                                                class="fa-solid fa-cube"
+                                                            ></i>
+                                                        </div>
+                                                        <span class="type ms-1"
+                                                            >Sodium</span
+                                                        >
+                                                    </div>
+                                                    <span class="value fw-bold"
+                                                        ><span id="sodium"
+                                                            >958</span
+                                                        ></span
+                                                    >
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="tab-pane fade"
+                                        id="tips-pane"
+                                        role="tabpanel"
+                                        aria-labelledby="tips-tab"
+                                        tabindex="0"
+                                    >
+                                        <div
+                                            class="tips-list d-flex flex-column gap-3"
+                                            id="tips"
+                                        >
+                                            <div
+                                                class="tip p-3 d-flex align-items-end"
+                                            >
+                                                <i
+                                                    class="fa-solid fa-circle-check mt-1"
+                                                ></i>
+                                                <p class="tip-content mb-0">
+                                                    Use a pizza stone for
+                                                    crispier crust
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="footer d-flex border-top align-items-center"
+                            >
+                                <button class="btn" onclick="displayMeal()">
+                                    <i class="fa-solid fa-rotate"></i>
+                                    Try Another Recipe
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
         <script src="js/bootstrap.bundle.min.js"></script>
         <script src="js/main.js"></script>
     </body>
