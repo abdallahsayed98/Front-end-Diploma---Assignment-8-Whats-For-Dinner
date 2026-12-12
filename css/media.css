@@ -20,10 +20,65 @@
     .header .navbar-brand p {
         font-size: 0.875rem;
     }
+
+    .recipe-display .reviews .rating {
+        font-size: 1rem;
+    }
+
+    .recipe-display .reviews .count {
+        font-size: 0.875rem;
+    }
+
+    .recipe-display .info .type {
+        font-size: 0.875rem;
+    }
+
+    .recipe-display .info .value {
+        font-size: 1rem;
+    }
+
+    .recipe-display #title {
+        font-size: 2.25rem;
+    }
+
+    .recipe-display #description {
+        font-size: 1.125rem;
+    }
+
+    .recipe-display .info-tabs .nav-link {
+        font-size: 1rem;
+    }
+
+    .recipe-display .nutrition .info .value {
+        font-size: 1.25rem;
+    }
+
+    .recipe-display .nutrition .info .type {
+        font-size: 1rem;
+    }
+
+    .recipe-display .time-warning .head {
+        font-size: 1rem;
+    }
+
+    .recipe-display .time-warning .message {
+        font-size: 0.875rem;
+    }
 }
 
 /* Large devices (desktops, 992px and up) */
 @media (min-width: 992px) {
+    .recipe-display .card {
+        height: 750px;
+    }
+
+    .recipe-display .card .card-image {
+        height: 100%;
+    }
+
+    .recipe-display .info i {
+        font-size: 1.5rem;
+    }
 }
 
 /* X-Large devices (large desktops, 1200px and up) */
