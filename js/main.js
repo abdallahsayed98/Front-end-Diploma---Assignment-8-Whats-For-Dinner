@@ -8,7 +8,7 @@ var meals = [
         prepTime: 15,
         cookTime: 20,
         servings: 2,
-        imgSrc: "https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=800",
+        imgSrc: "images/grilled-chicken-breast.jpg",
         imgAlt: "Grilled chicken breast with herbs and vegetables",
         reviews: { ratingAvg: 4.8, reviewsCount: 325 },
         ingredients: [
@@ -51,7 +51,7 @@ var meals = [
         prepTime: 15,
         cookTime: 25,
         servings: 3,
-        imgSrc: "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=800",
+        imgSrc: "images/chicken-alfredo-pasta.jpg",
         imgAlt: "Creamy chicken Alfredo pasta with Parmesan",
         reviews: { ratingAvg: 4.9, reviewsCount: 412 },
         ingredients: [
@@ -96,7 +96,7 @@ var meals = [
         prepTime: 20,
         cookTime: 20,
         servings: 4,
-        imgSrc: "https://images.unsplash.com/photo-1544025162-d76694265947?w=800",
+        imgSrc: "images/beef-kofta.jpg",
         imgAlt: "Grilled beef kofta kebabs with fresh vegetables",
         reviews: { ratingAvg: 4.8, reviewsCount: 286 },
         ingredients: [
@@ -140,7 +140,7 @@ var meals = [
         prepTime: 20,
         cookTime: 25,
         servings: 4,
-        imgSrc: "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=800",
+        imgSrc: "images/chicken-shawarma-plate.jpg",
         imgAlt: "Chicken shawarma plate with rice and garlic sauce",
         reviews: { ratingAvg: 4.9, reviewsCount: 521 },
         ingredients: [
@@ -186,7 +186,7 @@ var meals = [
         prepTime: 15,
         cookTime: 15,
         servings: 4,
-        imgSrc: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800",
+        imgSrc: "images/beef-burger.jpg",
         imgAlt: "Juicy beef burger with cheddar cheese and lettuce",
         reviews: { ratingAvg: 4.8, reviewsCount: 487 },
         ingredients: [
@@ -233,7 +233,7 @@ var meals = [
         prepTime: 10,
         cookTime: 15,
         servings: 2,
-        imgSrc: "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800",
+        imgSrc: "images/grilled-salmon.jpg",
         imgAlt: "Grilled salmon fillet with lemon and herbs",
         reviews: { ratingAvg: 4.9, reviewsCount: 376 },
         ingredients: [
@@ -277,7 +277,7 @@ var meals = [
         prepTime: 15,
         cookTime: 15,
         servings: 3,
-        imgSrc: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800",
+        imgSrc: "images/chicken-fried-rice.jpg",
         imgAlt: "Chicken fried rice with vegetables and scrambled eggs",
         reviews: { ratingAvg: 4.7, reviewsCount: 315 },
         ingredients: [
@@ -323,7 +323,7 @@ var meals = [
         prepTime: 30,
         cookTime: 50,
         servings: 6,
-        imgSrc: "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=800",
+        imgSrc: "images/beef-lasagna.jpg",
         imgAlt: "Baked beef lasagna with melted mozzarella cheese",
         reviews: { ratingAvg: 4.9, reviewsCount: 534 },
         ingredients: [
@@ -416,7 +416,7 @@ var meals = [
         prepTime: 15,
         cookTime: 20,
         servings: 4,
-        imgSrc: "https://images.unsplash.com/photo-1534352956036-cd81e27dd615?w=800",
+        imgSrc: "images/chicken-fajitas.jpg",
         imgAlt: "Chicken fajitas with colorful bell peppers and tortillas",
         reviews: { ratingAvg: 4.8, reviewsCount: 298 },
         ingredients: [
@@ -462,7 +462,7 @@ var meals = [
         prepTime: 10,
         cookTime: 35,
         servings: 4,
-        imgSrc: "https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=800",
+        imgSrc: "images/mushroom-risotto.jpg",
         imgAlt: "Creamy mushroom risotto topped with Parmesan",
         reviews: { ratingAvg: 4.8, reviewsCount: 257 },
         ingredients: [
@@ -505,7 +505,7 @@ var meals = [
         prepTime: 20,
         cookTime: 25,
         servings: 4,
-        imgSrc: "https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=800",
+        imgSrc: "images/chicken-parmesan.jpg",
         imgAlt: "Chicken Parmesan with tomato sauce and melted mozzarella",
         reviews: { ratingAvg: 4.9, reviewsCount: 365 },
         ingredients: [
@@ -550,7 +550,7 @@ var meals = [
         prepTime: 10,
         cookTime: 20,
         servings: 2,
-        imgSrc: "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800",
+        imgSrc: "images/grilled-beef-steak.jpg",
         imgAlt: "Grilled beef steak with vegetables and garlic butter",
         reviews: { ratingAvg: 4.9, reviewsCount: 451 },
         ingredients: [
@@ -595,7 +595,7 @@ var meals = [
         prepTime: 15,
         cookTime: 10,
         servings: 3,
-        imgSrc: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800",
+        imgSrc: "images/vegetable-stir-fry.jpg",
         imgAlt: "Colorful vegetable stir fry with broccoli and peppers",
         reviews: { ratingAvg: 4.6, reviewsCount: 176 },
         ingredients: [
@@ -641,7 +641,7 @@ var meals = [
         prepTime: 20,
         cookTime: 40,
         servings: 4,
-        imgSrc: "https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=800",
+        imgSrc: "images/seafood-paella.jpg",
         imgAlt: "Spanish seafood paella with shrimp and mussels",
         reviews: { ratingAvg: 4.9, reviewsCount: 326 },
         ingredients: [
@@ -737,7 +737,7 @@ var meals = [
         prepTime: 15,
         cookTime: 20,
         servings: 2,
-        imgSrc: "https://images.unsplash.com/photo-1547592180-85f173990554?w=800",
+        imgSrc: "images/greek-chicken-bowl.jpg",
         imgAlt: "Mediterranean chicken bowl with fresh vegetables and rice",
         reviews: { ratingAvg: 4.7, reviewsCount: 218 },
         ingredients: [
@@ -783,7 +783,7 @@ var meals = [
         prepTime: 20,
         cookTime: 25,
         servings: 4,
-        imgSrc: "https://images.unsplash.com/photo-1579208030886-b937da0925dc?w=800",
+        imgSrc: "images/fish-and-chips.jpg",
         imgAlt: "Crispy fish and chips with golden fries",
         reviews: { ratingAvg: 4.7, reviewsCount: 231 },
         ingredients: [
@@ -829,7 +829,7 @@ var meals = [
         prepTime: 15,
         cookTime: 20,
         servings: 4,
-        imgSrc: "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=800",
+        imgSrc: "images/beef-tacos.jpg",
         imgAlt: "Mexican beef tacos with lettuce, tomato and cheese",
         reviews: { ratingAvg: 4.6, reviewsCount: 289 },
         ingredients: [
@@ -875,7 +875,7 @@ var meals = [
         prepTime: 15,
         cookTime: 20,
         servings: 3,
-        imgSrc: "https://images.unsplash.com/photo-1547592180-85f173990554?w=800",
+        imgSrc: "images/chicken-teriyaki-bowl.jpg",
         imgAlt: "Teriyaki chicken rice bowl with vegetables and sesame seeds",
         reviews: { ratingAvg: 4.8, reviewsCount: 362 },
         ingredients: [
@@ -922,7 +922,7 @@ var meals = [
         prepTime: 20,
         cookTime: 40,
         servings: 4,
-        imgSrc: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=800",
+        imgSrc: "images/stuffed-bell-peppers.jpg",
         imgAlt: "Baked stuffed bell peppers with beef, rice and melted cheese",
         reviews: { ratingAvg: 4.7, reviewsCount: 194 },
         ingredients: [
@@ -969,7 +969,7 @@ var meals = [
         prepTime: 10,
         cookTime: 20,
         servings: 3,
-        imgSrc: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800",
+        imgSrc: "images/chicken-pesto-pasta.jpg",
         imgAlt: "Pesto pasta with grilled chicken and Parmesan",
         reviews: { ratingAvg: 4.8, reviewsCount: 302 },
         ingredients: [
