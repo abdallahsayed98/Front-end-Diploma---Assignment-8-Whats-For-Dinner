@@ -79,6 +79,11 @@
     .recipe-display .info i {
         font-size: 1.5rem;
     }
+
+    .recipe-display .card-body {
+        scrollbar-width: thin;
+        scrollbar-color: #fe886a4d transparent;
+    }
 }
 
 /* X-Large devices (large desktops, 1200px and up) */

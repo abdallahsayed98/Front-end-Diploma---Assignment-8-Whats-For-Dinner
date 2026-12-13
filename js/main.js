@@ -1045,7 +1045,7 @@ function updateIngredients(ingredientsList = []) {
         text += `<li>
                     <div class="d-flex">
                         <div class="index rounded-circle fw-bold d-flex justify-content-center align-items-center">
-                            ${i}
+                            ${i + 1}
                         </div>
                         <span class="ingredient">${ingredientsList[i]}</span>
                     </div>
@@ -1060,7 +1060,7 @@ function updateInstructions(instructionsList = []) {
     for (var i = 0; i < instructionsList.length; i++) {
         text += `<div class="d-flex gap-3">
                     <div class="instruction-index rounded-4 fw-bold text-white d-flex align-items-center justify-content-center">
-                        ${i}
+                        ${i + 1}
                     </div>
                     <div class="pt-2">
                         <p class="instruction mb-0">

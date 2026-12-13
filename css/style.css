@@ -7,13 +7,22 @@
     --color-secondary: #ff6900;
     --color-secondary-2: #fb2c36;
     --color-hover: #f54a00;
+    --color-danger: #e7000b;
+    --text-color-3: #364153;
+    --color-white: #fff;
+    --color-bg-orange: #fff7ed;
+    --color-bg-amber: #fffbeb;
+    --color-bg-green: #dcfce7;
+    --color-bg-blue: #dbeafe;
+    --color-border-3: #ebe6e7;
+    --color-shadow: #0000001a;
 }
 body {
     font-family: ui-sans-serif, system-ui, sans-serif;
     background-image: linear-gradient(
         to bottom right in oklab,
-        #fff7ed 0%,
-        #fffbeb 50%,
+        var(--color-bg-orange) 0%,
+        var(--color-bg-amber) 50%,
         #fefce8 100%
     );
     background-size: cover;
@@ -30,8 +39,8 @@ body {
 .header {
     --bs-border-color: var(--color-border-1);
     box-shadow:
-        0 1px 3px 0 #0000001a,
-        0 1px 2px -1px #0000001a;
+        0 1px 3px 0 var(--color-shadow),
+        0 1px 2px -1px var(--color-shadow);
 }
 
 .header .logo {
@@ -97,8 +106,8 @@ body {
     overflow: hidden;
     border-radius: 1.5rem;
     box-shadow:
-        0 20px 25px -5px #0000001a,
-        0 8px 10px -6px #0000001a;
+        0 20px 25px -5px var(--color-shadow),
+        0 8px 10px -6px var(--color-shadow);
     margin-bottom: 2rem;
     --bs-border-color: var(--color-border-1);
 }
@@ -111,8 +120,8 @@ body {
     left: 1.5rem;
     top: 1.5rem;
     box-shadow:
-        0 10px 15px -3px #0000001a,
-        0 4px 6px -4px #0000001a;
+        0 10px 15px -3px var(--color-shadow),
+        0 4px 6px -4px var(--color-shadow);
 }
 
 .recipe-display .reviews .rating {
@@ -179,12 +188,12 @@ body {
 }
 
 .recipe-display #level {
-    background-color: #dcfce7;
+    background-color: var(--color-bg-green);
     color: #008236;
 }
 
 .recipe-display #category {
-    background-color: #dbeafe;
+    background-color: var(--color-bg-blue);
     color: #1447e6;
 }
 
@@ -213,20 +222,20 @@ body {
 .recipe-display .footer {
     margin-top: 2rem;
     padding-top: 1.5rem;
-    --bs-border-color: #ebe6e7;
+    --bs-border-color: var(--color-border-3);
 }
 
 .recipe-display .footer .btn {
     --bs-btn-padding-x: 1rem;
     --bs-btn-padding-y: 0.5rem;
     --bs-btn-border-radius: 0.75rem;
-    --bs-btn-color: #fff;
-    --bs-btn-hover-color: #fff;
+    --bs-btn-color: var(--color-white);
+    --bs-btn-hover-color: var(--color-white);
     --bs-btn-font-size: 0.875rem;
     --bs-btn-font-weight: 600;
     box-shadow:
-        0 10px 15px -3px #0000001a,
-        0 4px 6px -4px #0000001a;
+        0 10px 15px -3px var(--color-shadow),
+        0 4px 6px -4px var(--color-shadow);
     background-image: linear-gradient(
         to right in oklab,
         var(--color-secondary) 0%,
@@ -235,20 +244,24 @@ body {
     transition: 0.15s all;
 }
 
+.recipe-display .footer .btn:active {
+    --bs-btn-active-color: var(--color-white);
+}
+
 .recipe-display .footer .btn:hover {
     scale: 105%;
     background-image: linear-gradient(
         to right in oklab,
         #f54900 0%,
-        #e7000b 100%
+        var(--color-danger) 100%
     );
     box-shadow:
-        0 20px 25px -5px #0000001a,
-        0 8px 10px -6px #0000001a;
+        0 20px 25px -5px var(--color-shadow),
+        0 8px 10px -6px var(--color-shadow);
 }
 
 .recipe-display .info-tabs .nav-tabs {
-    --bs-border-color: #ebe6e7;
+    --bs-border-color: var(--color-border-3);
 }
 
 .recipe-display .info-tabs .nav-link {
@@ -261,7 +274,7 @@ body {
 }
 
 .recipe-display .info-tabs .nav-link:hover {
-    color: #364153;
+    color: var(--text-color-3);
 }
 
 .recipe-display .info-tabs .nav-link.active {
@@ -272,13 +285,15 @@ body {
 .recipe-display .info-tabs .tab-pane {
     height: 380px;
     overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #fe886a4d transparent;
 }
 
 .recipe-display .info-tabs .ingredients-tab {
     background-image: linear-gradient(
         to bottom right in oklab,
-        #fff7ed 0%,
-        #fffbeb 100%
+        var(--color-bg-orange) 0%,
+        var(--color-bg-amber) 100%
     );
 }
 
@@ -288,7 +303,7 @@ body {
 
 .recipe-display .info-tabs .index {
     background-color: var(--color-secondary);
-    color: #fff;
+    color: var(--color-white);
     width: 1.5rem;
     height: 1.5rem;
     margin-right: 0.75rem;
@@ -297,7 +312,7 @@ body {
 }
 
 .recipe-display .info-tabs .ingredient {
-    color: #364153;
+    color: var(--text-color-3);
 }
 
 .recipe-display .info-tabs .instruction-index {
@@ -310,7 +325,7 @@ body {
 .recipe-display .info-tabs .tip {
     border-radius: 0.75rem;
     border-left: 4px solid #ffb900;
-    background-color: #fffbeb;
+    background-color: var(--color-bg-amber);
 }
 
 .recipe-display .info-tabs .tip i {
@@ -319,7 +334,7 @@ body {
 }
 
 .recipe-display .info-tabs .tip-content {
-    color: #364153;
+    color: var(--text-color-3);
 }
 
 .recipe-display .nutrition .info {
@@ -333,7 +348,7 @@ body {
 }
 
 .recipe-display .nutrition .info .type {
-    color: #364153;
+    color: var(--text-color-3);
     font-weight: 500;
     font-size: 0.75rem;
 }
@@ -344,12 +359,12 @@ body {
 }
 
 .recipe-display .calories .icon {
-    background-color: #ffedd4;
-    color: #f54a00;
+    background-color: var(--color-border-1);
+    color: var(--color-hover);
 }
 
 .recipe-display .protein .icon {
-    background-color: #dbeafe;
+    background-color: var(--color-bg-blue);
     color: #155dfc;
 }
 
@@ -360,11 +375,11 @@ body {
 
 .recipe-display .fat .icon {
     background-color: #ffe2e2;
-    color: #e7000b;
+    color: var(--color-danger);
 }
 
 .recipe-display .fiber .icon {
-    background-color: #dcfce7;
+    background-color: var(--color-bg-green);
     color: #00a63e;
 }
 
@@ -375,7 +390,7 @@ body {
 
 .recipe-display .time-warning {
     background-color: #fef2f2;
-    border-left: 4px solid #fb2c36;
+    border-left: 4px solid var(--color-secondary-2);
 }
 
 .recipe-display .time-warning {
@@ -383,7 +398,7 @@ body {
 }
 
 .recipe-display .time-warning i {
-    color: #fb2c36;
+    color: var(--color-secondary-2);
     font-size: 1.25rem;
 }
 
@@ -394,6 +409,6 @@ body {
 }
 
 .recipe-display .time-warning .message {
-    color: #e7000b;
+    color: var(--color-danger);
     font-size: 0.75rem;
 }
