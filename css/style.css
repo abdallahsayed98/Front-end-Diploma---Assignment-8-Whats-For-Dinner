@@ -272,6 +272,7 @@ body {
 .recipe-display .info-tabs .tab-pane {
     height: 380px;
     overflow-y: auto;
+    scrollbar-width: thin;
 }
 
 .recipe-display .info-tabs .ingredients-tab {
