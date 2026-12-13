@@ -277,6 +277,7 @@ body {
     height: 380px;
     overflow-y: auto;
     scrollbar-width: thin;
+    scrollbar-color: #fe886a4d transparent;
 }
 
 .recipe-display .info-tabs .ingredients-tab {
