@@ -235,6 +235,10 @@ body {
     transition: 0.15s all;
 }
 
+.recipe-display .footer .btn:active {
+    --bs-btn-active-color: #fff;
+}
+
 .recipe-display .footer .btn:hover {
     scale: 105%;
     background-image: linear-gradient(
